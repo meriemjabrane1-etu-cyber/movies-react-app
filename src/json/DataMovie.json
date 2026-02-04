@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "title": "Inception",
+   "year" : 2010,
+    "genre": ["Sci-Fi", "Action"],
+    "rating": 8.8,
+    "duration": "2h 28min",
+   "description" : "A thief enters dreams to steal secrets.",
+    "poster": "Inception"
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["Sci-Fi", "Drama"],
+    "rating": 8.6,
+    "duration": "2h 49min",
+    "description": "Explorers travel through a wormhole in space.",
+    "poster": "Interstellar"
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+   "year" : 2008,
+   "genre" : ["Action", "Crime"],
+   "rating" : 9.0,
+    "duration": "2h 32min",
+   "description" : "Batman faces the Joker in Gotham City.",
+   "poster" : "TheDarkKnight"
+  },
+  {
+   "id" : 4,
+    "title": "Avatar",
+   "year" : 2009,
+   "genre" : ["Fantasy", "Adventure"],
+   "rating" : 7.9,
+   "duration" : "2h 42min",
+   "description" : "A marine explores the alien world of Pandora.",
+   "poster" : "Avatar"
+  },
+  {
+   " id": 5,
+   "title" : "Titanic",
+    "year": 1997,
+    "genre": ["Romance", "Drama"],
+    "rating": 7.8,
+    "duration": "3h 14min",
+    "description": "A love story aboard the Titanic.",
+    "poster": "Titanic"
+  },
+  {
+    "id": 6,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": ["Action", "Drama"],
+    "rating": 8.5,
+    "duration": "2h 35min",
+    "description": "A Roman general seeks revenge.",
+    "poster": "Gladiator"
+  },
+  {
+    "id": 7,
+    "title": "TheMatrix",
+    "year": 1999,
+    "genre": ["Sci-Fi", "Action"],
+    "rating": 8.7,
+    "duration": "2h 16min",
+    "description": "A hacker discovers reality is a simulation.",
+    "poster": "TheMatrix"
+  },
+  {
+    "id": 8,
+    "title": "Forrest Gump",
+    "year": 1994,
+   "genre" : ["Drama", "Comedy"],
+    "rating": 8.8,
+    "duration": "2h 22min",
+    "description": "Life story of a simple man with a big heart.",
+    "poster": "ForrestGump"
+  },
+  {
+    "id": 9,
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": ["Drama"],
+   " rating": 8.8,
+    "duration": "2h 19min",
+    "description": "An underground fight club changes lives.",
+    "poster": "FightClub"
+  },
+  {
+    "id": 10,
+    "title": "Joker",
+    "year": 2019,
+    "genre": ["Drama", "Crime"],
+    "rating": 8.4,
+    "duration": "2h 2min",
+    "description": "A failed comedian turns into a criminal icon.",
+    "poster": "Joker"
+  },
+  {
+    "id": 11,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "genre": ["Action", "Superhero"],
+    "rating": 8.4,
+    "duration": "3h 1min",
+    "description": "The Avengers assemble one last time.",
+    "poster": "AvengersEndgame"
+  },
+  {
+    "id": 12,
+    "title": "John Wick",
+    "year": 2014,
+    "genre": ["Action", "Thriller"],
+    "rating": 7.9,
+    "duration": "1h 41min",
+    "description": "A retired hitman seeks revenge.",
+    "poster": "JohnWick"
+  }
+]
