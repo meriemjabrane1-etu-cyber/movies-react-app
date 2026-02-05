@@ -7,7 +7,6 @@ import { useNavigate } from "react-router-dom";
 function Home() {
   const [search, setSearch] = useState(""); 
   const navigate = useNavigate();
-
   const goToDetails = (id) => {
     navigate(`/movie/${id}`);
   };
